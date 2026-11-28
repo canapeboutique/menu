@@ -549,13 +549,31 @@ h2 {
     inset: 0 0 auto 0;
     height: calc(74px + env(safe-area-inset-top));
     padding: calc(12px + env(safe-area-inset-top)) 24px 10px;
-    grid-template-columns: 1fr auto;
+    grid-template-columns: minmax(0, 1fr) auto auto;
+    gap: 12px;
     background: var(--burgundy);
     box-shadow: 0 8px 28px rgba(35, 0, 10, .18);
   }
   .header__nav,
-  .header__contacts,
   .header__button { display: none; }
+
+  .header__contacts {
+      display: grid;
+      gap: 0;
+      font-size: 11px;
+      line-height: 1.5;
+      text-align: center;
+      white-space: nowrap;
+  }
+
+  .header__contacts a:empty {
+      display: none;
+  }
+
+  .header .logo {
+      width: 100%;
+      min-width: 0;
+  }
   .header .logo__title { font-size: 43px; }
   .header .logo__caption { font-size: 9px; letter-spacing: .18em; }
   .burger {
@@ -1456,4 +1474,25 @@ h2 {
   }
   .event-carousel__title { font-size: 18px; }
   .event-carousel__desc { font-size: 13px; }
+}
+@media (max-width: 480px) {
+    .header {
+        padding-inline: 12px;
+        gap: 8px;
+    }
+
+    .header .logo__image {
+        width: 100%;
+        max-width: 130px;
+        height: 44px;
+        object-fit: contain;
+    }
+
+    .header__contacts {
+        font-size: 10px;
+    }
+
+    .burger {
+        width: 30px;
+    }
 }
