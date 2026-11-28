@@ -513,7 +513,7 @@
     const el = document.querySelector('[data-footer]');
     if (!el) return;
 
-    const { brand, socials, nav, contacts, requisites, copyright } = menu_data.footer;
+    const { brand, socials, nav, contacts, requisites, howto, copyright } = menu_data.footer;
     const logo = menu_data.header.logo;
 
     el.innerHTML = `
@@ -539,6 +539,11 @@
       <div class="footer__col" id="requisites">
         <h3>${requisites.title}</h3>
         <p>${requisites.text}</p>
+      </div>
+
+      <div class="footer__col" id="howto">
+        <h3>${howto.title}</h3>
+        <p>${howto.text}</p>
       </div>
 
       <div class="footer__bottom">${copyright}</div>

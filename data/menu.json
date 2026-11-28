@@ -14,7 +14,7 @@
       { "label": "Контакты", "href": "#contacts" }
     ],
     "contacts": {
-      "phone": { "label": "+7 (903) 923-37-11", "href": "tel:+79039233711" },
+      "phone": { "label": "+7 (903) 923-37-11\n<br>ПН–СБ с 9:00 до 20:00<br>", "href": "tel:+79039233711" },
       "email": { "label": "", "href": "" }
     },
     "cta": {
@@ -277,6 +277,10 @@
     "requisites": {
       "title": "Реквизиты",
       "text": "ИП Беляева М.Г.<br>ИНН 246310628277<br>ОГРНИП 326246800077272<br>"
+    },
+    "howto": {
+      "title": "Как сделать заказ",
+      "text": "Для заказа Вам необходимо связаться с нами по <a style=\"display:inline; text-decoration:underline;\" href=\"tel:+79039233711\">телефону</a> или в мессенджерах (<a style=\"display:inline; text-decoration:underline;\" href=\"https://t.me/+79039233711\">ТГ</a>, MAX)."
     },
     "copyright": "© CANAPE 2024 — Все права защищены"
   },
